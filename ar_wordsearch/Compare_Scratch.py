@@ -1,8 +1,3 @@
-"""T6: compare From_Scratch.py (NumPy) with OpenCV on the pictures of our project.
-
-python -m ar_wordsearch.Compare_Scratch
-Saves T6_evaluation.json and T6_comparison.png
-"""
 
 import json
 from time import perf_counter
