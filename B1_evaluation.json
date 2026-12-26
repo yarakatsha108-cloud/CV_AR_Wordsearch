@@ -1,0 +1,287 @@
+{
+  "fonts": [
+    "sans",
+    "sans",
+    "arial.ttf",
+    "arialbd.ttf",
+    "tahoma.ttf",
+    "tahomabd.ttf",
+    "times.ttf",
+    "timesbd.ttf",
+    "segoeui.ttf",
+    "segoeuib.ttf",
+    "DejaVuSans.ttf",
+    "DejaVuSans-Bold.ttf"
+  ],
+  "conditions": [
+    {
+      "condition": "clear",
+      "cell_pixels": 48,
+      "blur_sigma": 0.0,
+      "cells": 1960,
+      "arabic_accuracy": 0.9765,
+      "arabic_top3": 1.0,
+      "arabic_without_dots": 0.6296,
+      "dot_count_accuracy": 0.9607,
+      "errors": 46,
+      "errors_from_dots_only": 20,
+      "english_accuracy": 0.8837
+    },
+    {
+      "condition": "light blur",
+      "cell_pixels": 48,
+      "blur_sigma": 1.2,
+      "cells": 1960,
+      "arabic_accuracy": 0.9806,
+      "arabic_top3": 0.9929,
+      "arabic_without_dots": 0.6255,
+      "dot_count_accuracy": 0.9622,
+      "errors": 38,
+      "errors_from_dots_only": 11,
+      "english_accuracy": 0.9036
+    },
+    {
+      "condition": "strong blur",
+      "cell_pixels": 48,
+      "blur_sigma": 2.4,
+      "cells": 1960,
+      "arabic_accuracy": 0.6194,
+      "arabic_top3": 0.8337,
+      "arabic_without_dots": 0.477,
+      "dot_count_accuracy": 0.6474,
+      "errors": 746,
+      "errors_from_dots_only": 308,
+      "english_accuracy": 0.826
+    },
+    {
+      "condition": "small",
+      "cell_pixels": 24,
+      "blur_sigma": 0.6,
+      "cells": 1960,
+      "arabic_accuracy": 0.9648,
+      "arabic_top3": 0.9908,
+      "arabic_without_dots": 0.6265,
+      "dot_count_accuracy": 0.9337,
+      "errors": 69,
+      "errors_from_dots_only": 34,
+      "english_accuracy": 0.8531
+    }
+  ],
+  "cell_size_sweep": [
+    {
+      "cell_pixels": 48,
+      "blur_sigma": 0.5,
+      "cells": 1960,
+      "arabic_accuracy": 0.9745,
+      "arabic_top3": 1.0,
+      "arabic_without_dots": 0.6311,
+      "dot_count_accuracy": 0.949,
+      "errors": 50,
+      "errors_from_dots_only": 27,
+      "english_accuracy": 0.8872
+    },
+    {
+      "cell_pixels": 40,
+      "blur_sigma": 0.5,
+      "cells": 1960,
+      "arabic_accuracy": 0.9821,
+      "arabic_top3": 1.0,
+      "arabic_without_dots": 0.6321,
+      "dot_count_accuracy": 0.952,
+      "errors": 35,
+      "errors_from_dots_only": 21,
+      "english_accuracy": 0.9066
+    },
+    {
+      "cell_pixels": 32,
+      "blur_sigma": 0.5,
+      "cells": 1960,
+      "arabic_accuracy": 0.9857,
+      "arabic_top3": 1.0,
+      "arabic_without_dots": 0.6321,
+      "dot_count_accuracy": 0.9643,
+      "errors": 28,
+      "errors_from_dots_only": 14,
+      "english_accuracy": 0.8867
+    },
+    {
+      "cell_pixels": 28,
+      "blur_sigma": 0.5,
+      "cells": 1960,
+      "arabic_accuracy": 0.9852,
+      "arabic_top3": 1.0,
+      "arabic_without_dots": 0.6342,
+      "dot_count_accuracy": 0.9602,
+      "errors": 29,
+      "errors_from_dots_only": 17,
+      "english_accuracy": 0.9061
+    },
+    {
+      "cell_pixels": 24,
+      "blur_sigma": 0.5,
+      "cells": 1960,
+      "arabic_accuracy": 0.977,
+      "arabic_top3": 0.9964,
+      "arabic_without_dots": 0.6306,
+      "dot_count_accuracy": 0.9342,
+      "errors": 45,
+      "errors_from_dots_only": 27,
+      "english_accuracy": 0.8684
+    },
+    {
+      "cell_pixels": 20,
+      "blur_sigma": 0.5,
+      "cells": 1960,
+      "arabic_accuracy": 0.9551,
+      "arabic_top3": 0.9791,
+      "arabic_without_dots": 0.6143,
+      "dot_count_accuracy": 0.9515,
+      "errors": 88,
+      "errors_from_dots_only": 15,
+      "english_accuracy": 0.8878
+    },
+    {
+      "cell_pixels": 18,
+      "blur_sigma": 0.5,
+      "cells": 1960,
+      "arabic_accuracy": 0.9189,
+      "arabic_top3": 0.9628,
+      "arabic_without_dots": 0.5913,
+      "dot_count_accuracy": 0.9092,
+      "errors": 159,
+      "errors_from_dots_only": 52,
+      "english_accuracy": 0.8398
+    },
+    {
+      "cell_pixels": 16,
+      "blur_sigma": 0.5,
+      "cells": 1960,
+      "arabic_accuracy": 0.8495,
+      "arabic_top3": 0.9347,
+      "arabic_without_dots": 0.5602,
+      "dot_count_accuracy": 0.849,
+      "errors": 295,
+      "errors_from_dots_only": 101,
+      "english_accuracy": 0.8327
+    },
+    {
+      "cell_pixels": 14,
+      "blur_sigma": 0.5,
+      "cells": 1960,
+      "arabic_accuracy": 0.8077,
+      "arabic_top3": 0.9311,
+      "arabic_without_dots": 0.5388,
+      "dot_count_accuracy": 0.8102,
+      "errors": 377,
+      "errors_from_dots_only": 153,
+      "english_accuracy": 0.4684
+    },
+    {
+      "cell_pixels": 12,
+      "blur_sigma": 0.5,
+      "cells": 1960,
+      "arabic_accuracy": 0.6684,
+      "arabic_top3": 0.852,
+      "arabic_without_dots": 0.4918,
+      "dot_count_accuracy": 0.6684,
+      "errors": 650,
+      "errors_from_dots_only": 303,
+      "english_accuracy": 0.8158
+    },
+    {
+      "cell_pixels": 10,
+      "blur_sigma": 0.5,
+      "cells": 1960,
+      "arabic_accuracy": 0.5148,
+      "arabic_top3": 0.7796,
+      "arabic_without_dots": 0.4173,
+      "dot_count_accuracy": 0.576,
+      "errors": 951,
+      "errors_from_dots_only": 321,
+      "english_accuracy": 0.6571
+    }
+  ],
+  "smallest_cell_with_95_percent_dots": null,
+  "error_reasons": {
+    "same body, wrong dots": 373,
+    "wrong body, right dots": 206,
+    "wrong body and dots": 320
+  },
+  "most_common_errors": [
+    {
+      "real": "غ",
+      "read": "ع",
+      "count": 66
+    },
+    {
+      "real": "ظ",
+      "read": "ط",
+      "count": 63
+    },
+    {
+      "real": "ي",
+      "read": "ر",
+      "count": 54
+    },
+    {
+      "real": "ث",
+      "read": "ت",
+      "count": 45
+    },
+    {
+      "real": "ض",
+      "read": "ص",
+      "count": 41
+    },
+    {
+      "real": "ب",
+      "read": "س",
+      "count": 39
+    },
+    {
+      "real": "ص",
+      "read": "س",
+      "count": 38
+    },
+    {
+      "real": "ج",
+      "read": "ح",
+      "count": 38
+    },
+    {
+      "real": "و",
+      "read": "ر",
+      "count": 28
+    },
+    {
+      "real": "خ",
+      "read": "ح",
+      "count": 27
+    },
+    {
+      "real": "ض",
+      "read": "س",
+      "count": 25
+    },
+    {
+      "real": "خ",
+      "read": "ع",
+      "count": 25
+    },
+    {
+      "real": "ف",
+      "read": "س",
+      "count": 25
+    },
+    {
+      "real": "ت",
+      "read": "ث",
+      "count": 24
+    },
+    {
+      "real": "ذ",
+      "read": "د",
+      "count": 24
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+[
+ {
+  "picture": "example_1.png",
+  "test": "DLT, largest distance between the two",
+  "difference": 0.0,
+  "allowed": 0.01,
+  "unit": "px",
+  "passed": true,
+  "scratch_ms": 0.6,
+  "opencv_ms": 0.03
+ },
+ {
+  "picture": "example_1.png",
+  "test": "RANSAC, extra error next to OpenCV",
+  "difference": 0.0,
+  "allowed": 0.5,
+  "unit": "px",
+  "passed": true,
+  "scratch_ms": 911.71,
+  "opencv_ms": 44.43
+ },
+ {
+  "picture": "example_1.png",
+  "test": "Warping, mean difference",
+  "difference": 0.000209,
+  "allowed": 0.5,
+  "unit": "gray levels",
+  "passed": true,
+  "scratch_ms": 400.49,
+  "opencv_ms": 1.18
+ },
+ {
+  "picture": "example_1.png",
+  "test": "Warping, largest difference",
+  "difference": 1.0,
+  "allowed": 5,
+  "unit": "gray levels",
+  "passed": true,
+  "scratch_ms": 400.49,
+  "opencv_ms": 1.18
+ },
+ {
+  "picture": "example_1.png",
+  "test": "Letters that T3 reads differently",
+  "difference": 0.0,
+  "allowed": 0,
+  "unit": "letters",
+  "passed": true,
+  "scratch_ms": 0.0,
+  "opencv_ms": 0.0
+ },
+ {
+  "picture": "example_1.png",
+  "test": "NCC, largest difference",
+  "difference": 7e-06,
+  "allowed": 0.001,
+  "unit": "score",
+  "passed": true,
+  "scratch_ms": 4216.63,
+  "opencv_ms": 40.16
+ },
+ {
+  "picture": "example_1.png",
+  "test": "Erosion, square 3x3",
+  "difference": 0.0,
+  "allowed": 0,
+  "unit": "pixels",
+  "passed": true,
+  "scratch_ms": 2.74,
+  "opencv_ms": 1.59
+ },
+ {
+  "picture": "example_1.png",
+  "test": "Dilation, square 3x3",
+  "difference": 0.0,
+  "allowed": 0,
+  "unit": "pixels",
+  "passed": true,
+  "scratch_ms": 1.21,
+  "opencv_ms": 0.16
+ },
+ {
+  "picture": "example_1.png",
+  "test": "Opening, square 3x3",
+  "difference": 0.0,
+  "allowed": 0,
+  "unit": "pixels",
+  "passed": true,
+  "scratch_ms": 1.89,
+  "opencv_ms": 0.45
+ },
+ {
+  "picture": "example_1.png",
+  "test": "Closing, square 3x3",
+  "difference": 0.0,
+  "allowed": 0,
+  "unit": "pixels",
+  "passed": true,
+  "scratch_ms": 1.28,
+  "opencv_ms": 0.17
+ },
+ {
+  "picture": "example_1.png",
+  "test": "Erosion, ellipse 9x9",
+  "difference": 0.0,
+  "allowed": 0,
+  "unit": "pixels",
+  "passed": true,
+  "scratch_ms": 3.13,
+  "opencv_ms": 1.36
+ },
+ {
+  "picture": "example_1.png",
+  "test": "Dilation, ellipse 9x9",
+  "difference": 0.0,
+  "allowed": 0,
+  "unit": "pixels",
+  "passed": true,
+  "scratch_ms": 3.18,
+  "opencv_ms": 0.59
+ },
+ {
+  "picture": "example_1.png",
+  "test": "Opening, ellipse 9x9",
+  "difference": 0.0,
+  "allowed": 0,
+  "unit": "pixels",
+  "passed": true,
+  "scratch_ms": 6.26,
+  "opencv_ms": 1.13
+ },
+ {
+  "picture": "example_1.png",
+  "test": "Closing, ellipse 9x9",
+  "difference": 0.0,
+  "allowed": 0,
+  "unit": "pixels",
+  "passed": true,
+  "scratch_ms": 6.24,
+  "opencv_ms": 1.12
+ },
+ {
+  "picture": "example_1.png",
+  "test": "Components, 4 neighbours",
+  "difference": 0.0,
+  "allowed": 0,
+  "unit": "components",
+  "passed": true,
+  "scratch_ms": 156.82,
+  "opencv_ms": 1.85
+ },
+ {
+  "picture": "example_1.png",
+  "test": "Components, 8 neighbours",
+  "difference": 0.0,
+  "allowed": 0,
+  "unit": "components",
+  "passed": true,
+  "scratch_ms": 225.87,
+  "opencv_ms": 0.83
+ },
+ {
+  "picture": "example_2.jpg",
+  "test": "DLT, largest distance between the two",
+  "difference": 4e-06,
+  "allowed": 0.01,
+  "unit": "px",
+  "passed": true,
+  "scratch_ms": 0.69,
+  "opencv_ms": 0.05
+ },
+ {
+  "picture": "example_2.jpg",
+  "test": "RANSAC, extra error next to OpenCV",
+  "difference": 0.265285,
+  "allowed": 0.5,
+  "unit": "px",
+  "passed": true,
+  "scratch_ms": 15.2,
+  "opencv_ms": 1.12
+ },
+ {
+  "picture": "example_2.jpg",
+  "test": "Warping, mean difference",
+  "difference": 0.000327,
+  "allowed": 0.5,
+  "unit": "gray levels",
+  "passed": true,
+  "scratch_ms": 105.51,
+  "opencv_ms": 0.55
+ },
+ {
+  "picture": "example_2.jpg",
+  "test": "Warping, largest difference",
+  "difference": 1.0,
+  "allowed": 5,
+  "unit": "gray levels",
+  "passed": true,
+  "scratch_ms": 105.51,
+  "opencv_ms": 0.55
+ },
+ {
+  "picture": "example_2.jpg",
+  "test": "Letters that T3 reads differently",
+  "difference": 0.0,
+  "allowed": 0,
+  "unit": "letters",
+  "passed": true,
+  "scratch_ms": 0.0,
+  "opencv_ms": 0.0
+ },
+ {
+  "picture": "example_2.jpg",
+  "test": "NCC, largest difference",
+  "difference": 1e-05,
+  "allowed": 0.001,
+  "unit": "score",
+  "passed": true,
+  "scratch_ms": 246.69,
+  "opencv_ms": 4.64
+ },
+ {
+  "picture": "example_2.jpg",
+  "test": "Erosion, square 3x3",
+  "difference": 0.0,
+  "allowed": 0,
+  "unit": "pixels",
+  "passed": true,
+  "scratch_ms": 0.43,
+  "opencv_ms": 0.08
+ },
+ {
+  "picture": "example_2.jpg",
+  "test": "Dilation, square 3x3",
+  "difference": 0.0,
+  "allowed": 0,
+  "unit": "pixels",
+  "passed": true,
+  "scratch_ms": 0.33,
+  "opencv_ms": 0.06
+ },
+ {
+  "picture": "example_2.jpg",
+  "test": "Opening, square 3x3",
+  "difference": 0.0,
+  "allowed": 0,
+  "unit": "pixels",
+  "passed": true,
+  "scratch_ms": 0.53,
+  "opencv_ms": 0.09
+ },
+ {
+  "picture": "example_2.jpg",
+  "test": "Closing, square 3x3",
+  "difference": 0.0,
+  "allowed": 0,
+  "unit": "pixels",
+  "passed": true,
+  "scratch_ms": 0.52,
+  "opencv_ms": 0.09
+ },
+ {
+  "picture": "example_2.jpg",
+  "test": "Erosion, ellipse 9x9",
+  "difference": 0.0,
+  "allowed": 0,
+  "unit": "pixels",
+  "passed": true,
+  "scratch_ms": 1.2,
+  "opencv_ms": 0.22
+ },
+ {
+  "picture": "example_2.jpg",
+  "test": "Dilation, ellipse 9x9",
+  "difference": 0.0,
+  "allowed": 0,
+  "unit": "pixels",
+  "passed": true,
+  "scratch_ms": 1.27,
+  "opencv_ms": 0.22
+ },
+ {
+  "picture": "example_2.jpg",
+  "test": "Opening, ellipse 9x9",
+  "difference": 0.0,
+  "allowed": 0,
+  "unit": "pixels",
+  "passed": true,
+  "scratch_ms": 2.37,
+  "opencv_ms": 0.42
+ },
+ {
+  "picture": "example_2.jpg",
+  "test": "Closing, ellipse 9x9",
+  "difference": 0.0,
+  "allowed": 0,
+  "unit": "pixels",
+  "passed": true,
+  "scratch_ms": 2.48,
+  "opencv_ms": 0.42
+ },
+ {
+  "picture": "example_2.jpg",
+  "test": "Components, 4 neighbours",
+  "difference": 0.0,
+  "allowed": 0,
+  "unit": "components",
+  "passed": true,
+  "scratch_ms": 99.63,
+  "opencv_ms": 0.62
+ },
+ {
+  "picture": "example_2.jpg",
+  "test": "Components, 8 neighbours",
+  "difference": 0.0,
+  "allowed": 0,
+  "unit": "components",
+  "passed": true,
+  "scratch_ms": 119.71,
+  "opencv_ms": 0.68
+ }
+]

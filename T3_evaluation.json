@@ -1,0 +1,3002 @@
+{
+  "datasets": {
+    "Examples/example_1.png": {
+      "orientation_ccw": 0,
+      "orientation_ambiguous": false,
+      "detection_ms": 9.457,
+      "median_recognition_ms": 63.959,
+      "median_word_search_ms": 2.154,
+      "matrix": [
+        "ELSBKQGBCN",
+        "NGCHCERNBS",
+        "DHDUUSRBSS",
+        "MBHEBRMNEJ",
+        "CAMERAROEN",
+        "PERDTESIJL",
+        "IRVRTFDSSS",
+        "XUILGLDIRW",
+        "EXICSBTVGP",
+        "LFVRRENROC"
+      ],
+      "words": {
+        "CAMERA": {
+          "word": "CAMERA",
+          "status": "EXACT_FOUND",
+          "exact": [
+            {
+              "start": [
+                4,
+                0
+              ],
+              "end": [
+                4,
+                5
+              ],
+              "direction": [
+                0,
+                1
+              ],
+              "cells": [
+                [
+                  4,
+                  0
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  4,
+                  2
+                ],
+                [
+                  4,
+                  3
+                ],
+                [
+                  4,
+                  4
+                ],
+                [
+                  4,
+                  5
+                ]
+              ],
+              "substitutions": []
+            }
+          ],
+          "tolerant": [],
+          "ground_truth_occurrences": 1,
+          "correct_paths": 1
+        },
+        "PIXEL": {
+          "word": "PIXEL",
+          "status": "EXACT_FOUND",
+          "exact": [
+            {
+              "start": [
+                5,
+                0
+              ],
+              "end": [
+                9,
+                0
+              ],
+              "direction": [
+                1,
+                0
+              ],
+              "cells": [
+                [
+                  5,
+                  0
+                ],
+                [
+                  6,
+                  0
+                ],
+                [
+                  7,
+                  0
+                ],
+                [
+                  8,
+                  0
+                ],
+                [
+                  9,
+                  0
+                ]
+              ],
+              "substitutions": []
+            }
+          ],
+          "tolerant": [],
+          "ground_truth_occurrences": 1,
+          "correct_paths": 1
+        },
+        "KERNEL": {
+          "word": "KERNEL",
+          "status": "EXACT_FOUND",
+          "exact": [
+            {
+              "start": [
+                0,
+                4
+              ],
+              "end": [
+                5,
+                9
+              ],
+              "direction": [
+                1,
+                1
+              ],
+              "cells": [
+                [
+                  0,
+                  4
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  2,
+                  6
+                ],
+                [
+                  3,
+                  7
+                ],
+                [
+                  4,
+                  8
+                ],
+                [
+                  5,
+                  9
+                ]
+              ],
+              "substitutions": []
+            }
+          ],
+          "tolerant": [],
+          "ground_truth_occurrences": 1,
+          "correct_paths": 1
+        },
+        "FILTER": {
+          "word": "FILTER",
+          "status": "EXACT_FOUND",
+          "exact": [
+            {
+              "start": [
+                9,
+                1
+              ],
+              "end": [
+                4,
+                6
+              ],
+              "direction": [
+                -1,
+                1
+              ],
+              "cells": [
+                [
+                  9,
+                  1
+                ],
+                [
+                  8,
+                  2
+                ],
+                [
+                  7,
+                  3
+                ],
+                [
+                  6,
+                  4
+                ],
+                [
+                  5,
+                  5
+                ],
+                [
+                  4,
+                  6
+                ]
+              ],
+              "substitutions": []
+            }
+          ],
+          "tolerant": [],
+          "ground_truth_occurrences": 1,
+          "correct_paths": 1
+        },
+        "CORNER": {
+          "word": "CORNER",
+          "status": "EXACT_FOUND",
+          "exact": [
+            {
+              "start": [
+                9,
+                9
+              ],
+              "end": [
+                9,
+                4
+              ],
+              "direction": [
+                0,
+                -1
+              ],
+              "cells": [
+                [
+                  9,
+                  9
+                ],
+                [
+                  9,
+                  8
+                ],
+                [
+                  9,
+                  7
+                ],
+                [
+                  9,
+                  6
+                ],
+                [
+                  9,
+                  5
+                ],
+                [
+                  9,
+                  4
+                ]
+              ],
+              "substitutions": []
+            }
+          ],
+          "tolerant": [],
+          "ground_truth_occurrences": 1,
+          "correct_paths": 1
+        },
+        "VISION": {
+          "word": "VISION",
+          "status": "EXACT_FOUND",
+          "exact": [
+            {
+              "start": [
+                8,
+                7
+              ],
+              "end": [
+                3,
+                7
+              ],
+              "direction": [
+                -1,
+                0
+              ],
+              "cells": [
+                [
+                  8,
+                  7
+                ],
+                [
+                  7,
+                  7
+                ],
+                [
+                  6,
+                  7
+                ],
+                [
+                  5,
+                  7
+                ],
+                [
+                  4,
+                  7
+                ],
+                [
+                  3,
+                  7
+                ]
+              ],
+              "substitutions": []
+            }
+          ],
+          "tolerant": [],
+          "ground_truth_occurrences": 1,
+          "correct_paths": 1
+        },
+        "MATRIX": {
+          "word": "MATRIX",
+          "status": "EXACT_FOUND",
+          "exact": [
+            {
+              "start": [
+                3,
+                6
+              ],
+              "end": [
+                8,
+                1
+              ],
+              "direction": [
+                1,
+                -1
+              ],
+              "cells": [
+                [
+                  3,
+                  6
+                ],
+                [
+                  4,
+                  5
+                ],
+                [
+                  5,
+                  4
+                ],
+                [
+                  6,
+                  3
+                ],
+                [
+                  7,
+                  2
+                ],
+                [
+                  8,
+                  1
+                ]
+              ],
+              "substitutions": []
+            }
+          ],
+          "tolerant": [],
+          "ground_truth_occurrences": 1,
+          "correct_paths": 1
+        },
+        "EDGE": {
+          "word": "EDGE",
+          "status": "EXACT_FOUND",
+          "exact": [
+            {
+              "start": [
+                3,
+                3
+              ],
+              "end": [
+                0,
+                0
+              ],
+              "direction": [
+                -1,
+                -1
+              ],
+              "cells": [
+                [
+                  3,
+                  3
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "substitutions": []
+            }
+          ],
+          "tolerant": [],
+          "ground_truth_occurrences": 1,
+          "correct_paths": 1
+        },
+        "ROBOT": {
+          "word": "ROBOT",
+          "status": "NOT_FOUND",
+          "exact": [],
+          "tolerant": [],
+          "ground_truth_occurrences": 0,
+          "correct_paths": 0
+        }
+      },
+      "shape": [
+        10,
+        10
+      ],
+      "with_features": {
+        "samples": 100,
+        "correct": 100,
+        "top3_correct": 100,
+        "accuracy": 1.0,
+        "top3_accuracy": 1.0
+      },
+      "ncc_only": {
+        "samples": 100,
+        "correct": 100,
+        "top3_correct": 100,
+        "accuracy": 1.0,
+        "top3_accuracy": 1.0
+      }
+    },
+    "Examples/example_2.jpg": {
+      "orientation_ccw": 0,
+      "orientation_ambiguous": false,
+      "detection_ms": 10.751,
+      "median_recognition_ms": 31.718,
+      "median_word_search_ms": 3.016,
+      "matrix": [
+        "MOLEXVGIOCAH",
+        "TOADICWPNOAO",
+        "UXNSCLYBGRZB",
+        "SLIVFATGXNLS",
+        "YOLSJVMKSECP",
+        "NFWPSEZEORVU",
+        "FFZFRKGVRXQL",
+        "GLEXIPSDIADE",
+        "CDNBSISREISN",
+        "KDLJRJTYORGR",
+        "IEDTZADWZPHE",
+        "KREXMFILTERK"
+      ],
+      "words": {
+        "CAMERA": {
+          "word": "CAMERA",
+          "status": "EXACT_FOUND",
+          "exact": [
+            {
+              "start": [
+                2,
+                4
+              ],
+              "end": [
+                7,
+                9
+              ],
+              "direction": [
+                1,
+                1
+              ],
+              "cells": [
+                [
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  5
+                ],
+                [
+                  4,
+                  6
+                ],
+                [
+                  5,
+                  7
+                ],
+                [
+                  6,
+                  8
+                ],
+                [
+                  7,
+                  9
+                ]
+              ],
+              "substitutions": []
+            }
+          ],
+          "tolerant": [],
+          "ground_truth_occurrences": 1,
+          "correct_paths": 1
+        },
+        "PIXEL": {
+          "word": "PIXEL",
+          "status": "EXACT_FOUND",
+          "exact": [
+            {
+              "start": [
+                7,
+                5
+              ],
+              "end": [
+                7,
+                1
+              ],
+              "direction": [
+                0,
+                -1
+              ],
+              "cells": [
+                [
+                  7,
+                  5
+                ],
+                [
+                  7,
+                  4
+                ],
+                [
+                  7,
+                  3
+                ],
+                [
+                  7,
+                  2
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              "substitutions": []
+            }
+          ],
+          "tolerant": [],
+          "ground_truth_occurrences": 1,
+          "correct_paths": 1
+        },
+        "KERNEL": {
+          "word": "KERNEL",
+          "status": "EXACT_FOUND",
+          "exact": [
+            {
+              "start": [
+                11,
+                11
+              ],
+              "end": [
+                6,
+                11
+              ],
+              "direction": [
+                -1,
+                0
+              ],
+              "cells": [
+                [
+                  11,
+                  11
+                ],
+                [
+                  10,
+                  11
+                ],
+                [
+                  9,
+                  11
+                ],
+                [
+                  8,
+                  11
+                ],
+                [
+                  7,
+                  11
+                ],
+                [
+                  6,
+                  11
+                ]
+              ],
+              "substitutions": []
+            }
+          ],
+          "tolerant": [],
+          "ground_truth_occurrences": 1,
+          "correct_paths": 1
+        },
+        "FILTER": {
+          "word": "FILTER",
+          "status": "EXACT_FOUND",
+          "exact": [
+            {
+              "start": [
+                11,
+                5
+              ],
+              "end": [
+                11,
+                10
+              ],
+              "direction": [
+                0,
+                1
+              ],
+              "cells": [
+                [
+                  11,
+                  5
+                ],
+                [
+                  11,
+                  6
+                ],
+                [
+                  11,
+                  7
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  9
+                ],
+                [
+                  11,
+                  10
+                ]
+              ],
+              "substitutions": []
+            }
+          ],
+          "tolerant": [],
+          "ground_truth_occurrences": 1,
+          "correct_paths": 1
+        },
+        "CORNER": {
+          "word": "CORNER",
+          "status": "EXACT_FOUND",
+          "exact": [
+            {
+              "start": [
+                0,
+                9
+              ],
+              "end": [
+                5,
+                9
+              ],
+              "direction": [
+                1,
+                0
+              ],
+              "cells": [
+                [
+                  0,
+                  9
+                ],
+                [
+                  1,
+                  9
+                ],
+                [
+                  2,
+                  9
+                ],
+                [
+                  3,
+                  9
+                ],
+                [
+                  4,
+                  9
+                ],
+                [
+                  5,
+                  9
+                ]
+              ],
+              "substitutions": []
+            }
+          ],
+          "tolerant": [],
+          "ground_truth_occurrences": 1,
+          "correct_paths": 1
+        },
+        "VISION": {
+          "word": "VISION",
+          "status": "EXACT_FOUND",
+          "exact": [
+            {
+              "start": [
+                0,
+                5
+              ],
+              "end": [
+                5,
+                0
+              ],
+              "direction": [
+                1,
+                -1
+              ],
+              "cells": [
+                [
+                  0,
+                  5
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  5,
+                  0
+                ]
+              ],
+              "substitutions": []
+            }
+          ],
+          "tolerant": [],
+          "ground_truth_occurrences": 1,
+          "correct_paths": 1
+        },
+        "MATRIX": {
+          "word": "MATRIX",
+          "status": "EXACT_FOUND",
+          "exact": [
+            {
+              "start": [
+                11,
+                4
+              ],
+              "end": [
+                6,
+                9
+              ],
+              "direction": [
+                -1,
+                1
+              ],
+              "cells": [
+                [
+                  11,
+                  4
+                ],
+                [
+                  10,
+                  5
+                ],
+                [
+                  9,
+                  6
+                ],
+                [
+                  8,
+                  7
+                ],
+                [
+                  7,
+                  8
+                ],
+                [
+                  6,
+                  9
+                ]
+              ],
+              "substitutions": []
+            }
+          ],
+          "tolerant": [],
+          "ground_truth_occurrences": 1,
+          "correct_paths": 1
+        },
+        "EDGE": {
+          "word": "EDGE",
+          "status": "EXACT_FOUND",
+          "exact": [
+            {
+              "start": [
+                8,
+                8
+              ],
+              "end": [
+                5,
+                5
+              ],
+              "direction": [
+                -1,
+                -1
+              ],
+              "cells": [
+                [
+                  8,
+                  8
+                ],
+                [
+                  7,
+                  7
+                ],
+                [
+                  6,
+                  6
+                ],
+                [
+                  5,
+                  5
+                ]
+              ],
+              "substitutions": []
+            }
+          ],
+          "tolerant": [],
+          "ground_truth_occurrences": 1,
+          "correct_paths": 1
+        },
+        "ROBOT": {
+          "word": "ROBOT",
+          "status": "NOT_FOUND",
+          "exact": [],
+          "tolerant": [],
+          "ground_truth_occurrences": 0,
+          "correct_paths": 0
+        }
+      },
+      "shape": [
+        12,
+        12
+      ],
+      "with_features": {
+        "samples": 144,
+        "correct": 142,
+        "top3_correct": 144,
+        "accuracy": 0.9861111111111112,
+        "top3_accuracy": 1.0
+      },
+      "ncc_only": {
+        "samples": 144,
+        "correct": 137,
+        "top3_correct": 143,
+        "accuracy": 0.9513888888888888,
+        "top3_accuracy": 0.9930555555555556
+      }
+    },
+    "snapshots/snapshot_20261216_211952_139183.png": {
+      "orientation_ccw": 0,
+      "orientation_ambiguous": false,
+      "detection_ms": 4.646,
+      "median_recognition_ms": 50.761,
+      "median_word_search_ms": 2.112,
+      "matrix": [
+        "ELSBKOGBCN",
+        "NGCHCERNBS",
+        "DHDUUSRBSS",
+        "MBHEBRMNEJ",
+        "CAMERAROEN",
+        "PERDTESIJL",
+        "IRVRTFDSSS",
+        "XUILGLDIRW",
+        "EXICSBTVGP",
+        "LFVRRENRQC"
+      ],
+      "words": {
+        "CAMERA": {
+          "word": "CAMERA",
+          "status": "EXACT_FOUND",
+          "exact": [
+            {
+              "start": [
+                4,
+                0
+              ],
+              "end": [
+                4,
+                5
+              ],
+              "direction": [
+                0,
+                1
+              ],
+              "cells": [
+                [
+                  4,
+                  0
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  4,
+                  2
+                ],
+                [
+                  4,
+                  3
+                ],
+                [
+                  4,
+                  4
+                ],
+                [
+                  4,
+                  5
+                ]
+              ],
+              "substitutions": []
+            }
+          ],
+          "tolerant": [],
+          "ground_truth_occurrences": 1,
+          "correct_paths": 1
+        },
+        "PIXEL": {
+          "word": "PIXEL",
+          "status": "EXACT_FOUND",
+          "exact": [
+            {
+              "start": [
+                5,
+                0
+              ],
+              "end": [
+                9,
+                0
+              ],
+              "direction": [
+                1,
+                0
+              ],
+              "cells": [
+                [
+                  5,
+                  0
+                ],
+                [
+                  6,
+                  0
+                ],
+                [
+                  7,
+                  0
+                ],
+                [
+                  8,
+                  0
+                ],
+                [
+                  9,
+                  0
+                ]
+              ],
+              "substitutions": []
+            }
+          ],
+          "tolerant": [],
+          "ground_truth_occurrences": 1,
+          "correct_paths": 1
+        },
+        "KERNEL": {
+          "word": "KERNEL",
+          "status": "EXACT_FOUND",
+          "exact": [
+            {
+              "start": [
+                0,
+                4
+              ],
+              "end": [
+                5,
+                9
+              ],
+              "direction": [
+                1,
+                1
+              ],
+              "cells": [
+                [
+                  0,
+                  4
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  2,
+                  6
+                ],
+                [
+                  3,
+                  7
+                ],
+                [
+                  4,
+                  8
+                ],
+                [
+                  5,
+                  9
+                ]
+              ],
+              "substitutions": []
+            }
+          ],
+          "tolerant": [],
+          "ground_truth_occurrences": 1,
+          "correct_paths": 1
+        },
+        "FILTER": {
+          "word": "FILTER",
+          "status": "EXACT_FOUND",
+          "exact": [
+            {
+              "start": [
+                9,
+                1
+              ],
+              "end": [
+                4,
+                6
+              ],
+              "direction": [
+                -1,
+                1
+              ],
+              "cells": [
+                [
+                  9,
+                  1
+                ],
+                [
+                  8,
+                  2
+                ],
+                [
+                  7,
+                  3
+                ],
+                [
+                  6,
+                  4
+                ],
+                [
+                  5,
+                  5
+                ],
+                [
+                  4,
+                  6
+                ]
+              ],
+              "substitutions": []
+            }
+          ],
+          "tolerant": [],
+          "ground_truth_occurrences": 1,
+          "correct_paths": 1
+        },
+        "CORNER": {
+          "word": "CORNER",
+          "status": "UNCERTAIN_FOUND",
+          "exact": [],
+          "tolerant": [
+            {
+              "start": [
+                9,
+                9
+              ],
+              "end": [
+                9,
+                4
+              ],
+              "direction": [
+                0,
+                -1
+              ],
+              "cells": [
+                [
+                  9,
+                  9
+                ],
+                [
+                  9,
+                  8
+                ],
+                [
+                  9,
+                  7
+                ],
+                [
+                  9,
+                  6
+                ],
+                [
+                  9,
+                  5
+                ],
+                [
+                  9,
+                  4
+                ]
+              ],
+              "substitutions": [
+                {
+                  "cell": [
+                    9,
+                    8
+                  ],
+                  "from": "Q",
+                  "to": "O",
+                  "score": 0.8478685021400452,
+                  "original_score": 0.855934739112854,
+                  "score_difference": 0.008066236972808838
+                }
+              ]
+            }
+          ],
+          "ground_truth_occurrences": 1,
+          "correct_paths": 1
+        },
+        "VISION": {
+          "word": "VISION",
+          "status": "EXACT_FOUND",
+          "exact": [
+            {
+              "start": [
+                8,
+                7
+              ],
+              "end": [
+                3,
+                7
+              ],
+              "direction": [
+                -1,
+                0
+              ],
+              "cells": [
+                [
+                  8,
+                  7
+                ],
+                [
+                  7,
+                  7
+                ],
+                [
+                  6,
+                  7
+                ],
+                [
+                  5,
+                  7
+                ],
+                [
+                  4,
+                  7
+                ],
+                [
+                  3,
+                  7
+                ]
+              ],
+              "substitutions": []
+            }
+          ],
+          "tolerant": [],
+          "ground_truth_occurrences": 1,
+          "correct_paths": 1
+        },
+        "MATRIX": {
+          "word": "MATRIX",
+          "status": "EXACT_FOUND",
+          "exact": [
+            {
+              "start": [
+                3,
+                6
+              ],
+              "end": [
+                8,
+                1
+              ],
+              "direction": [
+                1,
+                -1
+              ],
+              "cells": [
+                [
+                  3,
+                  6
+                ],
+                [
+                  4,
+                  5
+                ],
+                [
+                  5,
+                  4
+                ],
+                [
+                  6,
+                  3
+                ],
+                [
+                  7,
+                  2
+                ],
+                [
+                  8,
+                  1
+                ]
+              ],
+              "substitutions": []
+            }
+          ],
+          "tolerant": [],
+          "ground_truth_occurrences": 1,
+          "correct_paths": 1
+        },
+        "EDGE": {
+          "word": "EDGE",
+          "status": "EXACT_FOUND",
+          "exact": [
+            {
+              "start": [
+                3,
+                3
+              ],
+              "end": [
+                0,
+                0
+              ],
+              "direction": [
+                -1,
+                -1
+              ],
+              "cells": [
+                [
+                  3,
+                  3
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "substitutions": []
+            }
+          ],
+          "tolerant": [],
+          "ground_truth_occurrences": 1,
+          "correct_paths": 1
+        },
+        "ROBOT": {
+          "word": "ROBOT",
+          "status": "NOT_FOUND",
+          "exact": [],
+          "tolerant": [],
+          "ground_truth_occurrences": 0,
+          "correct_paths": 0
+        }
+      },
+      "shape": [
+        10,
+        10
+      ],
+      "with_features": {
+        "samples": 100,
+        "correct": 98,
+        "top3_correct": 100,
+        "accuracy": 0.98,
+        "top3_accuracy": 1.0
+      },
+      "ncc_only": {
+        "samples": 100,
+        "correct": 97,
+        "top3_correct": 100,
+        "accuracy": 0.97,
+        "top3_accuracy": 1.0
+      }
+    },
+    "independent_synthetic": {
+      "shape": [
+        8,
+        13
+      ],
+      "with_features": {
+        "samples": 104,
+        "correct": 94,
+        "top3_correct": 104,
+        "accuracy": 0.9038461538461539,
+        "top3_accuracy": 1.0
+      },
+      "ncc_only": {
+        "samples": 104,
+        "correct": 99,
+        "top3_correct": 104,
+        "accuracy": 0.9519230769230769,
+        "top3_accuracy": 1.0
+      }
+    }
+  },
+  "preprocessing": [
+    {
+      "condition": "Unmodified",
+      "filter": "none",
+      "threshold": "otsu",
+      "samples": 448,
+      "correct": 434,
+      "top3_correct": 448,
+      "accuracy": 0.96875,
+      "top3_accuracy": 1.0,
+      "median_batch_ms": 40.931
+    },
+    {
+      "condition": "Unmodified",
+      "filter": "none",
+      "threshold": "adaptive",
+      "samples": 448,
+      "correct": 437,
+      "top3_correct": 448,
+      "accuracy": 0.9754464285714286,
+      "top3_accuracy": 1.0,
+      "median_batch_ms": 60.945
+    },
+    {
+      "condition": "Unmodified",
+      "filter": "gaussian",
+      "threshold": "otsu",
+      "samples": 448,
+      "correct": 428,
+      "top3_correct": 446,
+      "accuracy": 0.9553571428571429,
+      "top3_accuracy": 0.9955357142857143,
+      "median_batch_ms": 46.36
+    },
+    {
+      "condition": "Unmodified",
+      "filter": "gaussian",
+      "threshold": "adaptive",
+      "samples": 448,
+      "correct": 433,
+      "top3_correct": 444,
+      "accuracy": 0.9665178571428571,
+      "top3_accuracy": 0.9910714285714286,
+      "median_batch_ms": 57.626
+    },
+    {
+      "condition": "Unmodified",
+      "filter": "median",
+      "threshold": "otsu",
+      "samples": 448,
+      "correct": 406,
+      "top3_correct": 437,
+      "accuracy": 0.90625,
+      "top3_accuracy": 0.9754464285714286,
+      "median_batch_ms": 89.682
+    },
+    {
+      "condition": "Unmodified",
+      "filter": "median",
+      "threshold": "adaptive",
+      "samples": 448,
+      "correct": 419,
+      "top3_correct": 441,
+      "accuracy": 0.9352678571428571,
+      "top3_accuracy": 0.984375,
+      "median_batch_ms": 127.535
+    },
+    {
+      "condition": "Unmodified",
+      "filter": "bilateral",
+      "threshold": "otsu",
+      "samples": 448,
+      "correct": 438,
+      "top3_correct": 447,
+      "accuracy": 0.9776785714285714,
+      "top3_accuracy": 0.9977678571428571,
+      "median_batch_ms": 55.542
+    },
+    {
+      "condition": "Unmodified",
+      "filter": "bilateral",
+      "threshold": "adaptive",
+      "samples": 448,
+      "correct": 435,
+      "top3_correct": 448,
+      "accuracy": 0.9709821428571429,
+      "top3_accuracy": 1.0,
+      "median_batch_ms": 60.99
+    },
+    {
+      "condition": "Gaussian noise (sigma 18)",
+      "filter": "none",
+      "threshold": "otsu",
+      "samples": 448,
+      "correct": 402,
+      "top3_correct": 441,
+      "accuracy": 0.8973214285714286,
+      "top3_accuracy": 0.984375,
+      "median_batch_ms": 52.245
+    },
+    {
+      "condition": "Gaussian noise (sigma 18)",
+      "filter": "none",
+      "threshold": "adaptive",
+      "samples": 448,
+      "correct": 375,
+      "top3_correct": 422,
+      "accuracy": 0.8370535714285714,
+      "top3_accuracy": 0.9419642857142857,
+      "median_batch_ms": 74.524
+    },
+    {
+      "condition": "Gaussian noise (sigma 18)",
+      "filter": "gaussian",
+      "threshold": "otsu",
+      "samples": 448,
+      "correct": 430,
+      "top3_correct": 447,
+      "accuracy": 0.9598214285714286,
+      "top3_accuracy": 0.9977678571428571,
+      "median_batch_ms": 54.082
+    },
+    {
+      "condition": "Gaussian noise (sigma 18)",
+      "filter": "gaussian",
+      "threshold": "adaptive",
+      "samples": 448,
+      "correct": 431,
+      "top3_correct": 442,
+      "accuracy": 0.9620535714285714,
+      "top3_accuracy": 0.9866071428571429,
+      "median_batch_ms": 71.293
+    },
+    {
+      "condition": "Gaussian noise (sigma 18)",
+      "filter": "median",
+      "threshold": "otsu",
+      "samples": 448,
+      "correct": 401,
+      "top3_correct": 434,
+      "accuracy": 0.8950892857142857,
+      "top3_accuracy": 0.96875,
+      "median_batch_ms": 99.419
+    },
+    {
+      "condition": "Gaussian noise (sigma 18)",
+      "filter": "median",
+      "threshold": "adaptive",
+      "samples": 448,
+      "correct": 407,
+      "top3_correct": 436,
+      "accuracy": 0.9084821428571429,
+      "top3_accuracy": 0.9732142857142857,
+      "median_batch_ms": 128.227
+    },
+    {
+      "condition": "Gaussian noise (sigma 18)",
+      "filter": "bilateral",
+      "threshold": "otsu",
+      "samples": 448,
+      "correct": 427,
+      "top3_correct": 445,
+      "accuracy": 0.953125,
+      "top3_accuracy": 0.9933035714285714,
+      "median_batch_ms": 47.835
+    },
+    {
+      "condition": "Gaussian noise (sigma 18)",
+      "filter": "bilateral",
+      "threshold": "adaptive",
+      "samples": 448,
+      "correct": 428,
+      "top3_correct": 446,
+      "accuracy": 0.9553571428571429,
+      "top3_accuracy": 0.9955357142857143,
+      "median_batch_ms": 73.75
+    },
+    {
+      "condition": "Salt and pepper noise (5% expected)",
+      "filter": "none",
+      "threshold": "otsu",
+      "samples": 448,
+      "correct": 372,
+      "top3_correct": 390,
+      "accuracy": 0.8303571428571429,
+      "top3_accuracy": 0.8705357142857143,
+      "median_batch_ms": 53.963
+    },
+    {
+      "condition": "Salt and pepper noise (5% expected)",
+      "filter": "none",
+      "threshold": "adaptive",
+      "samples": 448,
+      "correct": 414,
+      "top3_correct": 444,
+      "accuracy": 0.9241071428571429,
+      "top3_accuracy": 0.9910714285714286,
+      "median_batch_ms": 64.388
+    },
+    {
+      "condition": "Salt and pepper noise (5% expected)",
+      "filter": "gaussian",
+      "threshold": "otsu",
+      "samples": 448,
+      "correct": 404,
+      "top3_correct": 441,
+      "accuracy": 0.9017857142857143,
+      "top3_accuracy": 0.984375,
+      "median_batch_ms": 59.661
+    },
+    {
+      "condition": "Salt and pepper noise (5% expected)",
+      "filter": "gaussian",
+      "threshold": "adaptive",
+      "samples": 448,
+      "correct": 388,
+      "top3_correct": 430,
+      "accuracy": 0.8660714285714286,
+      "top3_accuracy": 0.9598214285714286,
+      "median_batch_ms": 88.647
+    },
+    {
+      "condition": "Salt and pepper noise (5% expected)",
+      "filter": "median",
+      "threshold": "otsu",
+      "samples": 448,
+      "correct": 407,
+      "top3_correct": 440,
+      "accuracy": 0.9084821428571429,
+      "top3_accuracy": 0.9821428571428571,
+      "median_batch_ms": 112.903
+    },
+    {
+      "condition": "Salt and pepper noise (5% expected)",
+      "filter": "median",
+      "threshold": "adaptive",
+      "samples": 448,
+      "correct": 419,
+      "top3_correct": 441,
+      "accuracy": 0.9352678571428571,
+      "top3_accuracy": 0.984375,
+      "median_batch_ms": 134.385
+    },
+    {
+      "condition": "Salt and pepper noise (5% expected)",
+      "filter": "bilateral",
+      "threshold": "otsu",
+      "samples": 448,
+      "correct": 361,
+      "top3_correct": 379,
+      "accuracy": 0.8058035714285714,
+      "top3_accuracy": 0.8459821428571429,
+      "median_batch_ms": 51.062
+    },
+    {
+      "condition": "Salt and pepper noise (5% expected)",
+      "filter": "bilateral",
+      "threshold": "adaptive",
+      "samples": 448,
+      "correct": 412,
+      "top3_correct": 441,
+      "accuracy": 0.9196428571428571,
+      "top3_accuracy": 0.984375,
+      "median_batch_ms": 58.342
+    },
+    {
+      "condition": "Horizontal motion blur (13 pixels)",
+      "filter": "none",
+      "threshold": "otsu",
+      "samples": 448,
+      "correct": 229,
+      "top3_correct": 304,
+      "accuracy": 0.5111607142857143,
+      "top3_accuracy": 0.6785714285714286,
+      "median_batch_ms": 47.236
+    },
+    {
+      "condition": "Horizontal motion blur (13 pixels)",
+      "filter": "none",
+      "threshold": "adaptive",
+      "samples": 448,
+      "correct": 237,
+      "top3_correct": 303,
+      "accuracy": 0.5290178571428571,
+      "top3_accuracy": 0.6763392857142857,
+      "median_batch_ms": 54.782
+    },
+    {
+      "condition": "Horizontal motion blur (13 pixels)",
+      "filter": "gaussian",
+      "threshold": "otsu",
+      "samples": 448,
+      "correct": 225,
+      "top3_correct": 299,
+      "accuracy": 0.5022321428571429,
+      "top3_accuracy": 0.6674107142857143,
+      "median_batch_ms": 55.891
+    },
+    {
+      "condition": "Horizontal motion blur (13 pixels)",
+      "filter": "gaussian",
+      "threshold": "adaptive",
+      "samples": 448,
+      "correct": 242,
+      "top3_correct": 314,
+      "accuracy": 0.5401785714285714,
+      "top3_accuracy": 0.7008928571428571,
+      "median_batch_ms": 60.418
+    },
+    {
+      "condition": "Horizontal motion blur (13 pixels)",
+      "filter": "median",
+      "threshold": "otsu",
+      "samples": 448,
+      "correct": 213,
+      "top3_correct": 282,
+      "accuracy": 0.47544642857142855,
+      "top3_accuracy": 0.6294642857142857,
+      "median_batch_ms": 103.243
+    },
+    {
+      "condition": "Horizontal motion blur (13 pixels)",
+      "filter": "median",
+      "threshold": "adaptive",
+      "samples": 448,
+      "correct": 231,
+      "top3_correct": 305,
+      "accuracy": 0.515625,
+      "top3_accuracy": 0.6808035714285714,
+      "median_batch_ms": 99.652
+    },
+    {
+      "condition": "Horizontal motion blur (13 pixels)",
+      "filter": "bilateral",
+      "threshold": "otsu",
+      "samples": 448,
+      "correct": 217,
+      "top3_correct": 299,
+      "accuracy": 0.484375,
+      "top3_accuracy": 0.6674107142857143,
+      "median_batch_ms": 48.392
+    },
+    {
+      "condition": "Horizontal motion blur (13 pixels)",
+      "filter": "bilateral",
+      "threshold": "adaptive",
+      "samples": 448,
+      "correct": 237,
+      "top3_correct": 311,
+      "accuracy": 0.5290178571428571,
+      "top3_accuracy": 0.6941964285714286,
+      "median_batch_ms": 56.955
+    },
+    {
+      "condition": "Lighting gradient (0.30 to 1.00)",
+      "filter": "none",
+      "threshold": "otsu",
+      "samples": 448,
+      "correct": 435,
+      "top3_correct": 447,
+      "accuracy": 0.9709821428571429,
+      "top3_accuracy": 0.9977678571428571,
+      "median_batch_ms": 52.027
+    },
+    {
+      "condition": "Lighting gradient (0.30 to 1.00)",
+      "filter": "none",
+      "threshold": "adaptive",
+      "samples": 448,
+      "correct": 438,
+      "top3_correct": 446,
+      "accuracy": 0.9776785714285714,
+      "top3_accuracy": 0.9955357142857143,
+      "median_batch_ms": 64.043
+    },
+    {
+      "condition": "Lighting gradient (0.30 to 1.00)",
+      "filter": "gaussian",
+      "threshold": "otsu",
+      "samples": 448,
+      "correct": 429,
+      "top3_correct": 447,
+      "accuracy": 0.9575892857142857,
+      "top3_accuracy": 0.9977678571428571,
+      "median_batch_ms": 62.11
+    },
+    {
+      "condition": "Lighting gradient (0.30 to 1.00)",
+      "filter": "gaussian",
+      "threshold": "adaptive",
+      "samples": 448,
+      "correct": 431,
+      "top3_correct": 445,
+      "accuracy": 0.9620535714285714,
+      "top3_accuracy": 0.9933035714285714,
+      "median_batch_ms": 60.959
+    },
+    {
+      "condition": "Lighting gradient (0.30 to 1.00)",
+      "filter": "median",
+      "threshold": "otsu",
+      "samples": 448,
+      "correct": 409,
+      "top3_correct": 440,
+      "accuracy": 0.9129464285714286,
+      "top3_accuracy": 0.9821428571428571,
+      "median_batch_ms": 99.953
+    },
+    {
+      "condition": "Lighting gradient (0.30 to 1.00)",
+      "filter": "median",
+      "threshold": "adaptive",
+      "samples": 448,
+      "correct": 422,
+      "top3_correct": 442,
+      "accuracy": 0.9419642857142857,
+      "top3_accuracy": 0.9866071428571429,
+      "median_batch_ms": 107.009
+    },
+    {
+      "condition": "Lighting gradient (0.30 to 1.00)",
+      "filter": "bilateral",
+      "threshold": "otsu",
+      "samples": 448,
+      "correct": 438,
+      "top3_correct": 448,
+      "accuracy": 0.9776785714285714,
+      "top3_accuracy": 1.0,
+      "median_batch_ms": 46.364
+    },
+    {
+      "condition": "Lighting gradient (0.30 to 1.00)",
+      "filter": "bilateral",
+      "threshold": "adaptive",
+      "samples": 448,
+      "correct": 434,
+      "top3_correct": 446,
+      "accuracy": 0.96875,
+      "top3_accuracy": 0.9955357142857143,
+      "median_batch_ms": 56.967
+    }
+  ],
+  "opencv_version": "5.0.0",
+  "numpy_version": "2.1.3",
+  "confidence_threshold": 0.63,
+  "minimum_margin": 0.075,
+  "configured_words": [
+    "CAMERA",
+    "PIXEL",
+    "KERNEL",
+    "FILTER",
+    "CORNER",
+    "VISION",
+    "MATRIX",
+    "EDGE",
+    "ROBOT"
+  ],
+  "with_features": {
+    "samples": 448,
+    "correct": 434,
+    "top3_correct": 448,
+    "accuracy": 0.96875,
+    "top3_accuracy": 1.0
+  },
+  "ncc_only": {
+    "samples": 448,
+    "correct": 433,
+    "top3_correct": 447,
+    "accuracy": 0.9665178571428571,
+    "top3_accuracy": 0.9977678571428571
+  },
+  "confusion_matrix": {
+    "order": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+    "counts": [
+      [
+        14,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        21,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        21,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        35,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        18,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        23,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        23,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        13,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        21,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        13,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        38,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        34,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9
+      ]
+    ],
+    "unknown_by_true_letter": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "errors": [
+    {
+      "source": "Examples/example_2.jpg",
+      "cell": [
+        0,
+        1
+      ],
+      "expected": "Q",
+      "prediction": "O",
+      "quality": "confident",
+      "candidates": [
+        {
+          "letter": "O",
+          "score": 0.905963122844696,
+          "ncc": 0.93013596534729
+        },
+        {
+          "letter": "D",
+          "score": 0.824635922908783,
+          "ncc": 0.8434691429138184
+        },
+        {
+          "letter": "Q",
+          "score": 0.7943512201309204,
+          "ncc": 0.8118256330490112
+        }
+      ]
+    },
+    {
+      "source": "Examples/example_2.jpg",
+      "cell": [
+        1,
+        11
+      ],
+      "expected": "Q",
+      "prediction": "O",
+      "quality": "uncertain",
+      "candidates": [
+        {
+          "letter": "O",
+          "score": 0.8105365037918091,
+          "ncc": 0.838784396648407
+        },
+        {
+          "letter": "Q",
+          "score": 0.7738616466522217,
+          "ncc": 0.8074907064437866
+        },
+        {
+          "letter": "D",
+          "score": 0.7562430500984192,
+          "ncc": 0.7871897220611572
+        }
+      ]
+    },
+    {
+      "source": "snapshots/snapshot_20261216_211952_139183.png",
+      "cell": [
+        0,
+        5
+      ],
+      "expected": "Q",
+      "prediction": "O",
+      "quality": "uncertain",
+      "candidates": [
+        {
+          "letter": "O",
+          "score": 0.8137338757514954,
+          "ncc": 0.82940673828125
+        },
+        {
+          "letter": "Q",
+          "score": 0.7870268821716309,
+          "ncc": 0.8224166631698608
+        },
+        {
+          "letter": "D",
+          "score": 0.7209204435348511,
+          "ncc": 0.7315210700035095
+        }
+      ]
+    },
+    {
+      "source": "snapshots/snapshot_20261216_211952_139183.png",
+      "cell": [
+        9,
+        8
+      ],
+      "expected": "O",
+      "prediction": "Q",
+      "quality": "uncertain",
+      "candidates": [
+        {
+          "letter": "Q",
+          "score": 0.855934739112854,
+          "ncc": 0.8830958008766174
+        },
+        {
+          "letter": "O",
+          "score": 0.8478685021400452,
+          "ncc": 0.8739945888519287
+        },
+        {
+          "letter": "D",
+          "score": 0.7703509330749512,
+          "ncc": 0.8006296157836914
+        }
+      ]
+    },
+    {
+      "source": "independent_synthetic",
+      "cell": [
+        1,
+        1
+      ],
+      "expected": "O",
+      "prediction": "D",
+      "quality": "uncertain",
+      "candidates": [
+        {
+          "letter": "D",
+          "score": 0.8713640570640564,
+          "ncc": 0.8869879245758057
+        },
+        {
+          "letter": "O",
+          "score": 0.8525445461273193,
+          "ncc": 0.8658462762832642
+        },
+        {
+          "letter": "G",
+          "score": 0.8146146535873413,
+          "ncc": 0.9225078821182251
+        }
+      ]
+    },
+    {
+      "source": "independent_synthetic",
+      "cell": [
+        2,
+        3
+      ],
+      "expected": "D",
+      "prediction": "O",
+      "quality": "uncertain",
+      "candidates": [
+        {
+          "letter": "O",
+          "score": 0.7207437753677368,
+          "ncc": 0.7613474130630493
+        },
+        {
+          "letter": "D",
+          "score": 0.7165969610214233,
+          "ncc": 0.7580569386482239
+        },
+        {
+          "letter": "Q",
+          "score": 0.644766628742218,
+          "ncc": 0.6864052414894104
+        }
+      ]
+    },
+    {
+      "source": "independent_synthetic",
+      "cell": [
+        2,
+        7
+      ],
+      "expected": "H",
+      "prediction": "N",
+      "quality": "uncertain",
+      "candidates": [
+        {
+          "letter": "N",
+          "score": 0.572293758392334,
+          "ncc": 0.6471484899520874
+        },
+        {
+          "letter": "H",
+          "score": 0.5241590142250061,
+          "ncc": 0.7074175477027893
+        },
+        {
+          "letter": "U",
+          "score": 0.48792508244514465,
+          "ncc": 0.5358672142028809
+        }
+      ]
+    },
+    {
+      "source": "independent_synthetic",
+      "cell": [
+        3,
+        9
+      ],
+      "expected": "W",
+      "prediction": "?",
+      "quality": "unknown",
+      "candidates": [
+        {
+          "letter": "W",
+          "score": 0.26406601071357727,
+          "ncc": 0.3991786539554596
+        },
+        {
+          "letter": "M",
+          "score": 0.25476884841918945,
+          "ncc": 0.4006672501564026
+        },
+        {
+          "letter": "N",
+          "score": 0.22896306216716766,
+          "ncc": 0.37428492307662964
+        }
+      ]
+    },
+    {
+      "source": "independent_synthetic",
+      "cell": [
+        3,
+        11
+      ],
+      "expected": "Y",
+      "prediction": "F",
+      "quality": "uncertain",
+      "candidates": [
+        {
+          "letter": "F",
+          "score": 0.4972129762172699,
+          "ncc": 0.5774450302124023
+        },
+        {
+          "letter": "Y",
+          "score": 0.4678664207458496,
+          "ncc": 0.6446693539619446
+        },
+        {
+          "letter": "T",
+          "score": 0.40651828050613403,
+          "ncc": 0.5247295498847961
+        }
+      ]
+    },
+    {
+      "source": "independent_synthetic",
+      "cell": [
+        5,
+        0
+      ],
+      "expected": "N",
+      "prediction": "H",
+      "quality": "uncertain",
+      "candidates": [
+        {
+          "letter": "H",
+          "score": 0.7921068668365479,
+          "ncc": 0.850696325302124
+        },
+        {
+          "letter": "N",
+          "score": 0.7875362038612366,
+          "ncc": 0.828639030456543
+        },
+        {
+          "letter": "W",
+          "score": 0.6490243077278137,
+          "ncc": 0.7420659065246582
+        }
+      ]
+    },
+    {
+      "source": "independent_synthetic",
+      "cell": [
+        6,
+        3
+      ],
+      "expected": "D",
+      "prediction": "O",
+      "quality": "uncertain",
+      "candidates": [
+        {
+          "letter": "O",
+          "score": 0.6952561140060425,
+          "ncc": 0.736053466796875
+        },
+        {
+          "letter": "D",
+          "score": 0.6943342089653015,
+          "ncc": 0.7356412410736084
+        },
+        {
+          "letter": "Q",
+          "score": 0.5904146432876587,
+          "ncc": 0.6319003701210022
+        }
+      ]
+    },
+    {
+      "source": "independent_synthetic",
+      "cell": [
+        6,
+        7
+      ],
+      "expected": "H",
+      "prediction": "N",
+      "quality": "uncertain",
+      "candidates": [
+        {
+          "letter": "N",
+          "score": 0.6065361499786377,
+          "ncc": 0.6621146202087402
+        },
+        {
+          "letter": "U",
+          "score": 0.5220606327056885,
+          "ncc": 0.5950961112976074
+        },
+        {
+          "letter": "H",
+          "score": 0.5209668874740601,
+          "ncc": 0.716383695602417
+        }
+      ]
+    },
+    {
+      "source": "independent_synthetic",
+      "cell": [
+        7,
+        8
+      ],
+      "expected": "V",
+      "prediction": "F",
+      "quality": "uncertain",
+      "candidates": [
+        {
+          "letter": "F",
+          "score": 0.5105329751968384,
+          "ncc": 0.5666298270225525
+        },
+        {
+          "letter": "V",
+          "score": 0.48341134190559387,
+          "ncc": 0.6340416669845581
+        },
+        {
+          "letter": "P",
+          "score": 0.4308578073978424,
+          "ncc": 0.5973930954933167
+        }
+      ]
+    },
+    {
+      "source": "independent_synthetic",
+      "cell": [
+        7,
+        11
+      ],
+      "expected": "Y",
+      "prediction": "F",
+      "quality": "uncertain",
+      "candidates": [
+        {
+          "letter": "F",
+          "score": 0.5593976378440857,
+          "ncc": 0.6365444660186768
+        },
+        {
+          "letter": "Y",
+          "score": 0.45047396421432495,
+          "ncc": 0.6294190287590027
+        },
+        {
+          "letter": "K",
+          "score": 0.42642462253570557,
+          "ncc": 0.6387224197387695
+        }
+      ]
+    }
+  ],
+  "most_common_errors": [
+    {
+      "expected": "Q",
+      "prediction": "O",
+      "count": 3
+    },
+    {
+      "expected": "D",
+      "prediction": "O",
+      "count": 2
+    },
+    {
+      "expected": "H",
+      "prediction": "N",
+      "count": 2
+    },
+    {
+      "expected": "Y",
+      "prediction": "F",
+      "count": 2
+    },
+    {
+      "expected": "O",
+      "prediction": "Q",
+      "count": 1
+    },
+    {
+      "expected": "O",
+      "prediction": "D",
+      "count": 1
+    },
+    {
+      "expected": "W",
+      "prediction": "?",
+      "count": 1
+    },
+    {
+      "expected": "N",
+      "prediction": "H",
+      "count": 1
+    },
+    {
+      "expected": "V",
+      "prediction": "F",
+      "count": 1
+    }
+  ]
+}

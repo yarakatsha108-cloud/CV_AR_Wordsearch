@@ -1,0 +1,189 @@
+{
+  "python": "3.13.17",
+  "opencv_python": "5.0.0.93",
+  "numpy": "2.1.3",
+  "performance": {
+    "source": "T4 generated MJPG clip",
+    "resolution": [
+      1280,
+      720
+    ],
+    "source_fps": 30,
+    "mode": "HighGUI display, decode, processing, rendering and event wait",
+    "stable_interval_1_based": [
+      13,
+      84
+    ],
+    "stable_frames": 72,
+    "stable_projected_frames": 72,
+    "stable_overlay_rebuilds": 0,
+    "overall_median_display_fps": 18.89,
+    "stable_median_display_fps": 18.83,
+    "stable_detection_percent": 0.0,
+    "median_ms_when_run": {
+      "Pose": 11.044,
+      "Detect": 8.202,
+      "Read": 64.668,
+      "Build": 80.542,
+      "Mask": 3.484,
+      "Project": 6.714,
+      "Render": 14.774
+    },
+    "tracker_counts": {
+      "frames": 84,
+      "detections": 1,
+      "detected": 1,
+      "tracking_attempts": 83,
+      "tracked": 83,
+      "recognitions": 3,
+      "word_search_calls": 4,
+      "word_updates": 1,
+      "stable_frames": 78,
+      "stable_detections": 0,
+      "losses": 0,
+      "replacements": 0
+    },
+    "ar_counts": {
+      "overlay_rebuilds": 1,
+      "projection_calls": 79
+    }
+  },
+  "alignment": {
+    "example_1_motion": {
+      "shape": [
+        10,
+        10
+      ],
+      "pose_samples": 25,
+      "valid_samples": 25,
+      "corner_rms_median_px": 3.011,
+      "corner_rms_max_px": 3.493,
+      "cell_center_rms_px": 1.609,
+      "centers_highlighted": 1068,
+      "centers_checked": 1075,
+      "ground_truth_exact_paths_match": true,
+      "statuses": {
+        "CAMERA": "EXACT_FOUND",
+        "PIXEL": "EXACT_FOUND",
+        "KERNEL": "EXACT_FOUND",
+        "FILTER": "EXACT_FOUND",
+        "CORNER": "EXACT_FOUND",
+        "VISION": "EXACT_FOUND",
+        "MATRIX": "EXACT_FOUND",
+        "EDGE": "EXACT_FOUND",
+        "ROBOT": "NOT_FOUND"
+      }
+    },
+    "example_2": {
+      "shape": [
+        12,
+        12
+      ],
+      "pose_samples": 1,
+      "valid_samples": 1,
+      "corner_rms_median_px": 0.374,
+      "corner_rms_max_px": 0.374,
+      "cell_center_rms_px": 0.375,
+      "centers_highlighted": 45,
+      "centers_checked": 45,
+      "ground_truth_exact_paths_match": true,
+      "statuses": {
+        "CAMERA": "EXACT_FOUND",
+        "PIXEL": "EXACT_FOUND",
+        "KERNEL": "EXACT_FOUND",
+        "FILTER": "EXACT_FOUND",
+        "CORNER": "EXACT_FOUND",
+        "VISION": "EXACT_FOUND",
+        "MATRIX": "EXACT_FOUND",
+        "EDGE": "EXACT_FOUND",
+        "ROBOT": "NOT_FOUND"
+      }
+    },
+    "rectangular_motion": {
+      "shape": [
+        10,
+        12
+      ],
+      "pose_samples": 25,
+      "valid_samples": 25,
+      "corner_rms_median_px": 2.168,
+      "corner_rms_max_px": 3.39,
+      "cell_center_rms_px": 1.275,
+      "centers_highlighted": 674,
+      "centers_checked": 675,
+      "ground_truth_exact_paths_match": true,
+      "statuses": {
+        "CAMERA": "EXACT_FOUND",
+        "PIXEL": "EXACT_FOUND",
+        "KERNEL": "NOT_FOUND",
+        "FILTER": "NOT_FOUND",
+        "CORNER": "EXACT_FOUND",
+        "VISION": "EXACT_FOUND",
+        "MATRIX": "NOT_FOUND",
+        "EDGE": "EXACT_FOUND",
+        "ROBOT": "NOT_FOUND"
+      }
+    }
+  },
+  "synthetic_occlusion": {
+    "quarter_grid": {
+      "state": "TRACK",
+      "cached_solution_reused": true,
+      "covered_pixels": 44100,
+      "clean_overlay_pixels_in_covered_area": 9399,
+      "alpha_leak_pixels": 0,
+      "changed_video_pixels_in_covered_area": 0,
+      "visible_clean_overlay_retained_percent": 98.06,
+      "restored_clean_overlay_percent_after_four_frames": 99.97,
+      "overlay_restored": true
+    },
+    "thin_pen": {
+      "state": "TRACK",
+      "cached_solution_reused": true,
+      "covered_pixels": 2333,
+      "clean_overlay_pixels_in_covered_area": 1166,
+      "alpha_leak_pixels": 0,
+      "changed_video_pixels_in_covered_area": 0,
+      "visible_clean_overlay_retained_percent": 94.62,
+      "restored_clean_overlay_percent_after_four_frames": 99.96,
+      "overlay_restored": true
+    }
+  },
+  "lifecycle": {
+    "initial_overlay_rebuilds": 1,
+    "initial_projections": 5,
+    "loss_clears_projection": true,
+    "reacquired_projection": true,
+    "same_size_replacement_events": [
+      {
+        "state": "TRACK",
+        "detail": "Checking puzzle identity (1/3)",
+        "old_solution": false,
+        "projected": false
+      },
+      {
+        "state": "TRACK",
+        "detail": "Checking puzzle identity (2/3)",
+        "old_solution": false,
+        "projected": false
+      },
+      {
+        "state": "LOST",
+        "detail": "Puzzle changed. Previous reading cleared",
+        "old_solution": false,
+        "projected": false
+      },
+      {
+        "state": "LOCK",
+        "detail": "Grid acquired with 480 ORB features",
+        "old_solution": false,
+        "projected": false
+      }
+    ],
+    "replacement_new_solution": true,
+    "reset_clears_projection": true,
+    "after_reset_projection": true,
+    "mirror_original_preserved": true,
+    "mirror_projection_matches": true
+  }
+}

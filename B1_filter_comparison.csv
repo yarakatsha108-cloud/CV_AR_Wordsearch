@@ -1,0 +1,7 @@
+method,clear,light blur,small cell,shadow
+Sharpen + Otsu (ours),97.6,98.4,97.0,97.3
+Otsu only,97.2,88.0,84.0,96.2
+Gaussian,98.2,97.7,95.0,98.2
+Median,95.2,95.3,93.1,96.9
+Bilateral,97.5,96.8,94.4,98.3
+Adaptive,97.4,98.3,77.0,97.9
