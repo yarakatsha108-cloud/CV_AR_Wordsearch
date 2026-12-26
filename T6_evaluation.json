@@ -6,8 +6,8 @@
   "allowed": 0.01,
   "unit": "px",
   "passed": true,
-  "scratch_ms": 0.6,
-  "opencv_ms": 0.03
+  "scratch_ms": 1.1,
+  "opencv_ms": 0.04
  },
  {
   "picture": "example_1.png",
@@ -16,8 +16,8 @@
   "allowed": 0.5,
   "unit": "px",
   "passed": true,
-  "scratch_ms": 911.71,
-  "opencv_ms": 44.43
+  "scratch_ms": 1013.16,
+  "opencv_ms": 25.52
  },
  {
   "picture": "example_1.png",
@@ -26,8 +26,8 @@
   "allowed": 0.5,
   "unit": "gray levels",
   "passed": true,
-  "scratch_ms": 400.49,
-  "opencv_ms": 1.18
+  "scratch_ms": 364.34,
+  "opencv_ms": 1.62
  },
  {
   "picture": "example_1.png",
@@ -36,8 +36,8 @@
   "allowed": 5,
   "unit": "gray levels",
   "passed": true,
-  "scratch_ms": 400.49,
-  "opencv_ms": 1.18
+  "scratch_ms": 364.34,
+  "opencv_ms": 1.62
  },
  {
   "picture": "example_1.png",
@@ -56,8 +56,8 @@
   "allowed": 0.001,
   "unit": "score",
   "passed": true,
-  "scratch_ms": 4216.63,
-  "opencv_ms": 40.16
+  "scratch_ms": 4195.3,
+  "opencv_ms": 19.23
  },
  {
   "picture": "example_1.png",
@@ -66,8 +66,8 @@
   "allowed": 0,
   "unit": "pixels",
   "passed": true,
-  "scratch_ms": 2.74,
-  "opencv_ms": 1.59
+  "scratch_ms": 1.14,
+  "opencv_ms": 0.21
  },
  {
   "picture": "example_1.png",
@@ -76,8 +76,8 @@
   "allowed": 0,
   "unit": "pixels",
   "passed": true,
-  "scratch_ms": 1.21,
-  "opencv_ms": 0.16
+  "scratch_ms": 0.93,
+  "opencv_ms": 0.13
  },
  {
   "picture": "example_1.png",
@@ -86,8 +86,8 @@
   "allowed": 0,
   "unit": "pixels",
   "passed": true,
-  "scratch_ms": 1.89,
-  "opencv_ms": 0.45
+  "scratch_ms": 1.44,
+  "opencv_ms": 0.18
  },
  {
   "picture": "example_1.png",
@@ -96,8 +96,8 @@
   "allowed": 0,
   "unit": "pixels",
   "passed": true,
-  "scratch_ms": 1.28,
-  "opencv_ms": 0.17
+  "scratch_ms": 1.01,
+  "opencv_ms": 0.18
  },
  {
   "picture": "example_1.png",
@@ -106,8 +106,8 @@
   "allowed": 0,
   "unit": "pixels",
   "passed": true,
-  "scratch_ms": 3.13,
-  "opencv_ms": 1.36
+  "scratch_ms": 2.64,
+  "opencv_ms": 0.58
  },
  {
   "picture": "example_1.png",
@@ -116,8 +116,8 @@
   "allowed": 0,
   "unit": "pixels",
   "passed": true,
-  "scratch_ms": 3.18,
-  "opencv_ms": 0.59
+  "scratch_ms": 2.6,
+  "opencv_ms": 0.87
  },
  {
   "picture": "example_1.png",
@@ -126,8 +126,8 @@
   "allowed": 0,
   "unit": "pixels",
   "passed": true,
-  "scratch_ms": 6.26,
-  "opencv_ms": 1.13
+  "scratch_ms": 5.85,
+  "opencv_ms": 1.16
  },
  {
   "picture": "example_1.png",
@@ -136,8 +136,8 @@
   "allowed": 0,
   "unit": "pixels",
   "passed": true,
-  "scratch_ms": 6.24,
-  "opencv_ms": 1.12
+  "scratch_ms": 6.0,
+  "opencv_ms": 1.24
  },
  {
   "picture": "example_1.png",
@@ -146,8 +146,8 @@
   "allowed": 0,
   "unit": "components",
   "passed": true,
-  "scratch_ms": 156.82,
-  "opencv_ms": 1.85
+  "scratch_ms": 161.63,
+  "opencv_ms": 1.31
  },
  {
   "picture": "example_1.png",
@@ -156,8 +156,8 @@
   "allowed": 0,
   "unit": "components",
   "passed": true,
-  "scratch_ms": 225.87,
-  "opencv_ms": 0.83
+  "scratch_ms": 234.52,
+  "opencv_ms": 0.95
  },
  {
   "picture": "example_2.jpg",
@@ -166,8 +166,8 @@
   "allowed": 0.01,
   "unit": "px",
   "passed": true,
-  "scratch_ms": 0.69,
-  "opencv_ms": 0.05
+  "scratch_ms": 0.48,
+  "opencv_ms": 0.02
  },
  {
   "picture": "example_2.jpg",
@@ -176,7 +176,7 @@
   "allowed": 0.5,
   "unit": "px",
   "passed": true,
-  "scratch_ms": 15.2,
+  "scratch_ms": 14.74,
   "opencv_ms": 1.12
  },
  {
@@ -186,8 +186,8 @@
   "allowed": 0.5,
   "unit": "gray levels",
   "passed": true,
-  "scratch_ms": 105.51,
-  "opencv_ms": 0.55
+  "scratch_ms": 92.11,
+  "opencv_ms": 0.45
  },
  {
   "picture": "example_2.jpg",
@@ -196,8 +196,8 @@
   "allowed": 5,
   "unit": "gray levels",
   "passed": true,
-  "scratch_ms": 105.51,
-  "opencv_ms": 0.55
+  "scratch_ms": 92.11,
+  "opencv_ms": 0.45
  },
  {
   "picture": "example_2.jpg",
@@ -216,8 +216,8 @@
   "allowed": 0.001,
   "unit": "score",
   "passed": true,
-  "scratch_ms": 246.69,
-  "opencv_ms": 4.64
+  "scratch_ms": 257.64,
+  "opencv_ms": 4.67
  },
  {
   "picture": "example_2.jpg",
@@ -226,7 +226,7 @@
   "allowed": 0,
   "unit": "pixels",
   "passed": true,
-  "scratch_ms": 0.43,
+  "scratch_ms": 0.47,
   "opencv_ms": 0.08
  },
  {
@@ -236,8 +236,8 @@
   "allowed": 0,
   "unit": "pixels",
   "passed": true,
-  "scratch_ms": 0.33,
-  "opencv_ms": 0.06
+  "scratch_ms": 0.3,
+  "opencv_ms": 0.05
  },
  {
   "picture": "example_2.jpg",
@@ -247,7 +247,7 @@
   "unit": "pixels",
   "passed": true,
   "scratch_ms": 0.53,
-  "opencv_ms": 0.09
+  "opencv_ms": 0.08
  },
  {
   "picture": "example_2.jpg",
@@ -257,7 +257,7 @@
   "unit": "pixels",
   "passed": true,
   "scratch_ms": 0.52,
-  "opencv_ms": 0.09
+  "opencv_ms": 0.08
  },
  {
   "picture": "example_2.jpg",
@@ -266,7 +266,7 @@
   "allowed": 0,
   "unit": "pixels",
   "passed": true,
-  "scratch_ms": 1.2,
+  "scratch_ms": 1.17,
   "opencv_ms": 0.22
  },
  {
@@ -276,7 +276,7 @@
   "allowed": 0,
   "unit": "pixels",
   "passed": true,
-  "scratch_ms": 1.27,
+  "scratch_ms": 1.2,
   "opencv_ms": 0.22
  },
  {
@@ -286,7 +286,7 @@
   "allowed": 0,
   "unit": "pixels",
   "passed": true,
-  "scratch_ms": 2.37,
+  "scratch_ms": 2.4,
   "opencv_ms": 0.42
  },
  {
@@ -296,7 +296,7 @@
   "allowed": 0,
   "unit": "pixels",
   "passed": true,
-  "scratch_ms": 2.48,
+  "scratch_ms": 2.53,
   "opencv_ms": 0.42
  },
  {
@@ -306,8 +306,8 @@
   "allowed": 0,
   "unit": "components",
   "passed": true,
-  "scratch_ms": 99.63,
-  "opencv_ms": 0.62
+  "scratch_ms": 87.43,
+  "opencv_ms": 0.54
  },
  {
   "picture": "example_2.jpg",
@@ -316,7 +316,7 @@
   "allowed": 0,
   "unit": "components",
   "passed": true,
-  "scratch_ms": 119.71,
-  "opencv_ms": 0.68
+  "scratch_ms": 125.02,
+  "opencv_ms": 0.73
  }
 ]

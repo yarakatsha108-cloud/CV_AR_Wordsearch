@@ -1,0 +1,145 @@
+{
+  "search_16x16_ten_words": {
+    "boards": 100,
+    "boards_equal_to_brute_force": 100,
+    "hidden_paths_found": 1000,
+    "hidden_paths": 1000,
+    "median_ms": 0.849,
+    "max_ms": 1.327,
+    "frame_ms_at_15_fps": 66.7
+  },
+  "end_to_end": [
+    {
+      "grid": 8,
+      "page_turn_ccw": 0,
+      "state": "TRACK",
+      "letter_accuracy": 0.9844,
+      "exact": 4,
+      "uncertain": 1,
+      "words": 5,
+      "projected": true,
+      "marks_ms": 11.48
+    },
+    {
+      "grid": 8,
+      "page_turn_ccw": 90,
+      "state": "TRACK",
+      "letter_accuracy": 0.9531,
+      "exact": 4,
+      "uncertain": 1,
+      "words": 5,
+      "projected": true,
+      "marks_ms": 17.2
+    },
+    {
+      "grid": 8,
+      "page_turn_ccw": 180,
+      "state": "TRACK",
+      "letter_accuracy": 0.9375,
+      "exact": 3,
+      "uncertain": 2,
+      "words": 5,
+      "projected": true,
+      "marks_ms": 14.14
+    },
+    {
+      "grid": 8,
+      "page_turn_ccw": 270,
+      "state": "TRACK",
+      "letter_accuracy": 1.0,
+      "exact": 5,
+      "uncertain": 0,
+      "words": 5,
+      "projected": true,
+      "marks_ms": 13.31
+    },
+    {
+      "grid": 12,
+      "page_turn_ccw": 0,
+      "state": "TRACK",
+      "letter_accuracy": 1.0,
+      "exact": 10,
+      "uncertain": 0,
+      "words": 10,
+      "projected": true,
+      "marks_ms": 13.07
+    },
+    {
+      "grid": 12,
+      "page_turn_ccw": 90,
+      "state": "TRACK",
+      "letter_accuracy": 0.9722,
+      "exact": 8,
+      "uncertain": 1,
+      "words": 10,
+      "projected": true,
+      "marks_ms": 12.87
+    },
+    {
+      "grid": 12,
+      "page_turn_ccw": 180,
+      "state": "TRACK",
+      "letter_accuracy": 0.9653,
+      "exact": 8,
+      "uncertain": 1,
+      "words": 10,
+      "projected": true,
+      "marks_ms": 13.29
+    },
+    {
+      "grid": 12,
+      "page_turn_ccw": 270,
+      "state": "TRACK",
+      "letter_accuracy": 0.9931,
+      "exact": 10,
+      "uncertain": 0,
+      "words": 10,
+      "projected": true,
+      "marks_ms": 13.47
+    },
+    {
+      "grid": 16,
+      "page_turn_ccw": 0,
+      "state": "TRACK",
+      "letter_accuracy": 0.9883,
+      "exact": 10,
+      "uncertain": 0,
+      "words": 10,
+      "projected": true,
+      "marks_ms": 12.78
+    },
+    {
+      "grid": 16,
+      "page_turn_ccw": 90,
+      "state": "TRACK",
+      "letter_accuracy": 0.9805,
+      "exact": 9,
+      "uncertain": 1,
+      "words": 10,
+      "projected": true,
+      "marks_ms": 12.8
+    },
+    {
+      "grid": 16,
+      "page_turn_ccw": 180,
+      "state": "TRACK",
+      "letter_accuracy": 0.9727,
+      "exact": 7,
+      "uncertain": 3,
+      "words": 10,
+      "projected": true,
+      "marks_ms": 12.74
+    },
+    {
+      "grid": 16,
+      "page_turn_ccw": 270,
+      "state": "TRACK",
+      "letter_accuracy": 0.9805,
+      "exact": 8,
+      "uncertain": 2,
+      "words": 10,
+      "projected": true,
+      "marks_ms": 10.53
+    }
+  ]
+}

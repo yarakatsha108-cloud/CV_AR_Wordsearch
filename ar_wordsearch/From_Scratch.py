@@ -3,7 +3,6 @@ import numpy as np
 
 # Homography
 def project(points, matrix):
-    """Move (x, y) points with a homography: multiply, then divide by w."""
     points = np.asarray(points, np.float64)
     moved = np.column_stack((points, np.ones(len(points)))) @ matrix.T
     with np.errstate(divide="ignore", invalid="ignore"):
@@ -11,7 +10,6 @@ def project(points, matrix):
 
 
 def normalize_points(points):
-    """Center the points on (0, 0) with a mean distance of sqrt(2). Returns the points and the matrix."""
     center = points.mean(axis=0)
     distance = np.linalg.norm(points - center, axis=1).mean()
     scale = np.sqrt(2) / max(distance, 1e-12)
@@ -22,7 +20,6 @@ def normalize_points(points):
 
 
 def find_homography(source, target):
-    """DLT: every pair of points gives two equations A h = 0. The answer is the last vector of the SVD."""
     source, target = np.asarray(source, np.float64), np.asarray(target, np.float64)
     if len(source) < 4 or len(source) != len(target):
         raise ValueError("A homography needs at least 4 pairs of points.")
@@ -44,7 +41,6 @@ def find_homography(source, target):
 
 
 def find_homography_ransac(source, target, threshold=2.5, max_iterations=10000, confidence=0.999, seed=0):
-    """Try random groups of 4 pairs and keep the matrix that most pairs agree with."""
     source, target = np.asarray(source, np.float64), np.asarray(target, np.float64)
     rng = np.random.default_rng(seed)
 
@@ -93,7 +89,6 @@ def bilinear(image, x, y):
 
 
 def warp(image, matrix, size):
-    """For every OUTPUT pixel, ask where it comes from in the input. size = (width, height)."""
     width, height = size
     x, y = np.meshgrid(np.arange(width), np.arange(height))
     source = project(np.column_stack((x.ravel(), y.ravel())), np.linalg.inv(matrix))
